@@ -1,13 +1,32 @@
 user: JoseFilhoMax
 
-show: [summary]
+show: [about, summary, languages, repos, streaks, weekly]
 
 count:
   private: true
   orgs: true
+  retroactive: true
 
 look:
   style: classic
-  color: github
+  color: cyan
   animations: true
   background: none
+  border: false
+
+cards:
+  about:
+    title: About
+    headline: "Hi, I'm *José Maximino*"
+    lines:
+      - "Working across *IT Operations*, *AWS Cloud* and *DevOps*."
+      - "Focused on *FinOps*, *Security* and *Automation*."
+    facts:
+      Cloud: "AWS & DevOps"
+      Focus: "FinOps, Security & Automation"
+  summary:
+    ring: github
+  languages:
+    count: 6
+  repos:
+    count: 6
