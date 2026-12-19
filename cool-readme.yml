@@ -1,0 +1,13 @@
+user: JoseFilhoMax
+
+show: [summary]
+
+count:
+  private: true
+  orgs: true
+
+look:
+  style: classic
+  color: github
+  animations: true
+  background: none
